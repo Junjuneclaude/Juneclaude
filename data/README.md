@@ -6,7 +6,7 @@ Badges: MIHAS, Malaysia Book of Records, Dermatologist Tested, Clinically Tested
 Tagline: Research-led • Multifunctional • Market-ready. Skincare • Beauty Cosmetics.
 Back page: "From Malaysia. For the World." B2B partnership QR code – Fazyeera Empire Sdn. Bhd. / CHARMS Cosmetic Skincare.
 
-Full ingredient lists (INCI) are only in the PDF – open it for those.
+Full ingredient lists: see `CHARMS_ingredients.md`.
 
 | # | Product | Hook | Size | Key points |
 |---|---------|------|------|-----------|
